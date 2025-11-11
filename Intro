@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fern & Fable Art</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", "Comic Sans MS", sans-serif;
+      background: linear-gradient(180deg, #fffaf5, #e6f7ff);
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background-color: #c2f0e7;
+      padding: 20px 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h1 {
+      margin: 0;
+      color: #3d7b6e;
+      font-size: 2em;
+    }
+    p.tagline {
+      margin: 5px 0 0;
+      font-style: italic;
+      color: #555;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background-color: #c2f0e7;
+      padding: 10px;
+      font-size: 0.9em;
+    }
+    a {
+      color: #3d7b6e;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌿 Fern & Fable Art 🌿</h1>
+    <p class="tagline">Whimsical creatures and nature-inspired joy</p>
+  </header>
+
+  <section class="gallery">
+    <img src="https://placekitten.com/300/300" alt="Example artwork 1">
+    <img src="https://placebear.com/300/300" alt="Example artwork 2">
+    <img src="https://placekitten.com/301/301" alt="Example artwork 3">
+  </section>
+
+  <footer>
+    <p>✨ Follow me on Instagram: <a href="#">@fernandfable</a> ✨</p>
+  </footer>
+</body>
+</html>
